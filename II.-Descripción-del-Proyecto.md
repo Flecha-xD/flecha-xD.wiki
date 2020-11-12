@@ -6,8 +6,15 @@ La entidad busca progresar generando valor público y mejorando la calidad de vi
 ### Visión
 La tendencia seguida por la institución es vanguardista, moderna y competitiva basada en referencias nacionales e internacionales. Pretende establecer una conexión que reconozca, respete y gestione la diversidad e interculturalidad entre habitantes y entorno, centrandose en prácticas democráticas, participativas y autónomas.
 # Objetivo del Proyecto
-
 ## Desarrollo de Aplicaciones Móviles para el Instituto de la juventud 
+Cuce del proyecto en Sicoes: 15-1201-00-616228-0-E
+* T
+* 
+* 
+* 
 ## Adecuaciones 
+El objetivo principal del equipo "-> xD (Flecha-xD)", es crear una aplicación funcional como un Sistema de Gestión de Contenidos (CMS o Content Management System) en el que sólo autoridades del Instituto de la Juventud puedan publicar información. De esta forma, quienes descarguen la plataforma android, pueden interactuar con el contenido. 
 # Requerimientos Generales
 # Usuarios
+* Usuarios
+* Administradores
