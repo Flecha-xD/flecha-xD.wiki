@@ -15,7 +15,6 @@ La Paz, 19 de noviembre, 2020
 ## Descripción del Proyecto
 
 ➲ Introducción <br>
-ㅤㅤㅤㅤㅤ➣ Documentación <br>
 ㅤㅤㅤㅤㅤ➣ Información del Cliente <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Misión <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Visión <br>
