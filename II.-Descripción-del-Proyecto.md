@@ -1,19 +1,16 @@
 # Introducción
 ## Información del Cliente
-El Ministerio de Justicia y Transparencia Estatal de Bolivia, es una institución gubernamental encargada de promover el ejercicio, la protección, el acceso y la restitución de los Derechos Fundamentales a nivel nacional e internacional. Además, pretende consolidar diferentes sistemas de justicia que generen una equidad de oportunidades mediante el desarrollo de políticas, planes ,programas, protectos y acciones acordes a las necesidades sociales e institucionales.  
-
-
-
-
+El Ministerio de Justicia y Transparencia Estatal de Bolivia, es una institución gubernamental encargada de promover el ejercicio, la protección, el acceso y la restitución de los Derechos Fundamentales a nivel nacional e internacional. Además, pretende consolidar diferentes sistemas de justicia que generen una equidad de oportunidades mediante el desarrollo de políticas, planes ,programas, protectos y acciones acordes a las necesidades sociales e institucionales. No obstante, otros objetivos específicos se enfocan en el desarrollo de una cultura de consumo responsable que provea productos y servicios que cumplan los estándares de calidad propuestos por el Viceministerio de Defensa de los Derechos del Usuario y Consumidor. Este, busca formar un marco legal capaz de establecer principios, disposiciones generales y procedimientos de atención y gestión de reclamos para vivir bien a partir de una efectiva protección y defensa de las personas, en la práctica de su rol económico y social.
 
 ### Misión
-
+Se prentenden desarrollar y ejecutar políticas y normas de manera participativa para promover el acceso a la justicia social, el pluralismo y la transparencia de la gestión pública. Así, se garantiza el pleno ejercicio de los derechos individuales y colectivos de las bolivianas y los bolivianos para vivir bien.
 ### Visión
-
+Liderar el proceso de revolución de la justicia social, el pluralismo jurídico y la gestión pública transparente; promoviendo el ejercicio de los derechos humanos con equidad e igualdad de oportunidades de las bolivianas y los bolivianos. igualmente se instaura la cultura de transparencia e integridad; con servidores públicos idóneos, éticos, competentes y comprometidos que luchan de manera efectiva contra la corrupción.
 # Objetivo del Proyecto
+Desarrollar una aplicación de atención al usuario y al consumidor dirigida para que todos los ciudadanos bolivianos en calidad de usuarios y consumidores puedan realizar reclamos y efectivizarlos de manera rápida y directa. Actualmente el Ministerio de Justicia a través del Viceministerio de Defensa de los Derechos del Usuario y Consumidor no llega a los 9 departamentos del Estado Plurinacional de Bolivia, por lo que se espera que con la aplicación, el alcance llegue aciudades intermediarias, provincias y lugares alejados; sentando presencia institucional como Ministerio de Justicia y dando cumplimiento al mandato encomendado por el Decreto Supremo N°29894.
 ## Desarrollo de una Aplicación Móvil de Atención al Usuario y al Consumidor 
-Cuce del proyecto en Sicoes: 16-0030-00-713910-0-E
-Enlace de contratación: shorturl.at/vLPX2
+Cuce del proyecto en Sicoes: 16-0030-00-713910-0-E <br>
+Enlace de contratación: _shorturl.at/vLPX2_
 * Uso de Bases de Datos
 * Aplicación Android
 * Soporte y Mantenimiento por seis meses
