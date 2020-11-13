@@ -19,7 +19,7 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Misión <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Visión <br>
 ➲ Objetivo del Proyecto  <br>
-ㅤㅤㅤㅤㅤ➣ Desarrollo de Aplicaciones Móviles para el Instituto de la juventud <br>
+ㅤㅤㅤㅤㅤ➣ Desarrollo de una Aplicación Móvil de Atención al Usuario y al Consumidor <br>
 ㅤㅤㅤㅤㅤ➣ Adecuaciones <br>
 ➲ Requerimientos Generales <br>
 ➲ Usuarios<br>
