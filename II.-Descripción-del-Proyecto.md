@@ -7,22 +7,29 @@ Se prentenden desarrollar y ejecutar políticas y normas de manera participativa
 ### Visión
 Liderar el proceso de revolución de la justicia social, el pluralismo jurídico y la gestión pública transparente; promoviendo el ejercicio de los derechos humanos con equidad e igualdad de oportunidades de las bolivianas y los bolivianos. igualmente se instaura la cultura de transparencia e integridad; con servidores públicos idóneos, éticos, competentes y comprometidos que luchan de manera efectiva contra la corrupción.
 # Objetivo del Proyecto
-Desarrollar una aplicación de atención al usuario y al consumidor dirigida para que todos los ciudadanos bolivianos en calidad de usuarios y consumidores puedan realizar reclamos y efectivizarlos de manera rápida y directa. Actualmente el Ministerio de Justicia a través del Viceministerio de Defensa de los Derechos del Usuario y Consumidor no llega a los 9 departamentos del Estado Plurinacional de Bolivia, por lo que se espera que con la aplicación, el alcance llegue aciudades intermediarias, provincias y lugares alejados; sentando presencia institucional como Ministerio de Justicia y dando cumplimiento al mandato encomendado por el Decreto Supremo N°29894.
 ## Desarrollo de una Aplicación Móvil de Atención al Usuario y al Consumidor 
 Cuce del proyecto en Sicoes: 16-0030-00-713910-0-E <br>
-Enlace de contratación: _shorturl.at/vLPX2_
+Enlace de contratación: _shorturl.at/vLPX2_ <br>
+Se pretende desarrollar una aplicación de atención al usuario y al consumidor dirigida para que todos los ciudadanos bolivianos en calidad de usuarios y consumidores puedan realizar reclamos y efectivizarlos de manera rápida y directa. Actualmente el Ministerio de Justicia a través del Viceministerio de Defensa de los Derechos del Usuario y Consumidor no llega a los 9 departamentos del Estado Plurinacional de Bolivia, por lo que se espera que con la aplicación, el alcance llegue aciudades intermediarias, provincias y lugares alejados; sentando presencia institucional como Ministerio de Justicia y dando cumplimiento al mandato encomendado por el Decreto Supremo N°29894.
+## Adecuaciones 
+El objetivo principal del equipo "-> xD (Flecha-xD)", es producir una aplicación móvil para Android de tipo CRM (Administrador de Relaciones con los Clientes) totalmente funcional para el Viceministerio de Defensa de los Derechos del Consumidor. Sin embargo, a diferencia de los solicitado en la documentación, no se plantea el uso de Sistemas Operativos, lenguajes y servidores orientados a plataformas de escritorio. 
+# Requerimientos Generales
 * Uso de Bases de Datos
 * Aplicación Android
 * Soporte y Mantenimiento por seis meses
 * Acceso como Administrador
 * Fácil uso y acceso
 * Implementación y funcionalidad
-## Adecuaciones 
-El objetivo principal del equipo "-> xD (Flecha-xD)", es producir una aplicación móvil para Android de tipo CRM (Administrador de Relaciones con los Clientes) totalmente funcional para el Viceministerio de Defensa de los Derechos del Consumidor. Sin embargo, a diferencia de los solicitado en la documentación, no se plantea el uso de Sistemas Operativos, lenguajes y servidores orientados a plataformas de escritorio. 
-# Requerimientos Generales
-
-backend: java
-frontend: android
+### Back-End
+* MySQL
+* Firebase
+* Java
+* Parse
+### Front-End
+* HTML5
+* Android
+* JQuery
+* XML
 # Usuarios
 * **Administradores.** Poseen permisos de acceso total a la información en la base de datos, además de la capacidad de añadir, actualizar, eliminar datos. Asimismo, pueden validar reclamos e interactuar con las personas que lo requieran.
 
