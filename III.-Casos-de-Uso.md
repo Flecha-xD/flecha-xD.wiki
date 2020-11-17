@@ -3,7 +3,17 @@ Los Casos de Uso o Usecases, son actividades, interacciones o acciones graficada
 # Diagramas
 ## Administradores 
 ### ➫ _Ingresar como administrador_
+![SesionAdmin](https://user-images.githubusercontent.com/49009615/99414574-b5500f00-28d5-11eb-92f0-af3d450ac3b0.png)
 ### ➫ _Ver, desechar y atender Reclamos_
+![AdminReclamos](https://user-images.githubusercontent.com/49009615/99414575-b5e8a580-28d5-11eb-8b13-1c31cb875625.png)
+### ➫ _Ver Historial de Reclamos Atentidos_
+![HistorialReclamos](https://user-images.githubusercontent.com/49009615/99414569-b41ee200-28d5-11eb-802d-6b6c924cbc6a.png)
+### ➫ _Añadir Productos al Subcidio_
+![AñadirSubsidio](https://user-images.githubusercontent.com/49009615/99414577-b5e8a580-28d5-11eb-919f-31420b88cb4e.png)
+### ➫ _Editar Productos del Subcidio_
+![ModificarSubsidio](https://user-images.githubusercontent.com/49009615/99414581-b6813c00-28d5-11eb-8495-8ca20c167720.png)
+### ➫ _Salir del modo Administrador_
+![Salir](https://user-images.githubusercontent.com/49009615/99414573-b5500f00-28d5-11eb-9a28-a3f772ea0761.png)
 
 ## Usuarios
 ### ➫ _Ingreso a la aplicación_
