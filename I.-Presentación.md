@@ -29,10 +29,12 @@ La Paz, 19 de noviembre, 2020
 ➲ Diagramas <br>
 ㅤㅤㅤㅤㅤ➣ Administradores <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingresar como administrador <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Añadir productos al subsidio <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Editar productos del subsidio <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Eliminar productos del subsidio <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Atender reclamos <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ver, desechar y atender Reclamos <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ver Historial de Reclamos Atendidos <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Añadir Productos al Subsidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Modificar Productos del Subsidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Salir del Modo Administrador <br>
+
 ㅤㅤㅤㅤㅤ➣ Usuarios <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingreso a la aplicación <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Escribir una Denuncia <br>
