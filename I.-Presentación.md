@@ -28,16 +28,18 @@ La Paz, 19 de noviembre, 2020
 ➲ Introducción <br>
 ➲ Diagramas <br>
 ㅤㅤㅤㅤㅤ➣ Administradores <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingresar como administrador <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Añadir productos al subcidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Editar productos del subcidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Eliminar productos del subcidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Atender reclamos <br>
 ㅤㅤㅤㅤㅤ➣ Usuarios <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ <br>
-
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingreso a la aplicación <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Escribir una Denuncia <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Consultar productos del Subcidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Averiguar sobre el Contacto <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Conocer más sobre la normativa <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Cambiar configuraciones y revisar historial de reclamos <br>
 ## Mockups
 ➲ Introducción <br>
 ➲ Interfaz de Usuario <br>
