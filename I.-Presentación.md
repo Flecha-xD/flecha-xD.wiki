@@ -29,14 +29,14 @@ La Paz, 19 de noviembre, 2020
 ➲ Diagramas <br>
 ㅤㅤㅤㅤㅤ➣ Administradores <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingresar como administrador <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Añadir productos al subcidio <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Editar productos del subcidio <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Eliminar productos del subcidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Añadir productos al subsidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Editar productos del subsidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Eliminar productos del subsidio <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Atender reclamos <br>
 ㅤㅤㅤㅤㅤ➣ Usuarios <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingreso a la aplicación <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Escribir una Denuncia <br>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Consultar productos del Subcidio <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Consultar productos del Subsidio <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Averiguar sobre el Contacto <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Conocer más sobre la normativa <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Cambiar configuraciones y revisar historial de reclamos <br>
