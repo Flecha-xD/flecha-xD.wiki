@@ -46,15 +46,8 @@ La Paz, 19 de noviembre, 2020
 ➲ Introducción <br>
 ➲ Interfaz de Usuario <br>
 ㅤㅤㅤㅤㅤ➣ Diagramas <br>
-➲ Correspondientes a casos de uso <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
-ㅤㅤㅤㅤㅤ➣ <br>
+➲ Interfaz de Administrador <br>
+ㅤㅤㅤㅤㅤ➣ Diagramas <br>
 
 ## Arquitectura de Software
 ➲ Introducción <br>
