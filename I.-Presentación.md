@@ -68,6 +68,7 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤ➣ Tecnologías <br>
 
 ## Scrum
+➲ Introducción <br>
 ➲ Sprint 1 <br>
 ㅤㅤㅤㅤㅤ➣ Tareas Completadas <br>
 ㅤㅤㅤㅤㅤ➣ Tareas Arrastradas <br>
