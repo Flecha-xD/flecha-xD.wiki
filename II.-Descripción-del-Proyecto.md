@@ -21,15 +21,14 @@ El objetivo principal del equipo "-> xD (Flecha-xD)", es producir una aplicació
 * Fácil uso y acceso
 * Implementación y funcionalidad
 ### Back-End
-* MySQL
+* Javascript
 * Firebase
 * Java
 * Parse
 ### Front-End
 * HTML5
 * Android
-* JQuery
-* XML
+* MaterialUI
 # Usuarios
 * **Administradores.** Poseen permisos de acceso total a la información en la base de datos, además de la capacidad de añadir, actualizar, eliminar datos. Asimismo, pueden validar reclamos e interactuar con las personas que lo requieran.
 
