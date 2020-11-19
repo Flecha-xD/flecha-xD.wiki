@@ -24,12 +24,13 @@ El objetivo principal del equipo "-> xD (Flecha-xD)", es producir una aplicació
 * Javascript
 * Firebase
 * Java
-* Parse
 ### Front-End
 * HTML5
 * Android
 * MaterialUI
 # Usuarios
-* **Administradores.** Poseen permisos de acceso total a la información en la base de datos, además de la capacidad de añadir, actualizar, eliminar datos. Asimismo, pueden validar reclamos e interactuar con las personas que lo requieran.
+* **Administrador de Sistemas.** Poseen permisos de acceso total a la información en la base de datos de manera manual; son los encargados de registrar a los funcionarios del Viceministerio en la Base de Datos para que estos puedan atender los reclamos de los clientes.
 
-* **Usuarios.** A diferencia de los administradores, sólo pueden acceder a información pública o propia, pero nunca de terceros. Como data propia, manejan su registro de reclamos y los datos solicitados al realizar la denuncia. 
+* **Atención al Cliente.** Poseen permisos de acceso total a la información en la base de datos, además de la capacidad de añadir, actualizar, eliminar datos. Asimismo, pueden validar reclamos e interactuar con las personas que lo requieran.
+
+* **Consumidores.** A diferencia de los administradores, sólo pueden acceder a información pública o propia, pero nunca de terceros. Como data propia, manejan su registro de reclamos y los datos solicitados al realizar la denuncia. 
