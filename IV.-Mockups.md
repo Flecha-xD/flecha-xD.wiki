@@ -82,7 +82,7 @@ Tal y como se requiere por el cliente, para el manejo de la aplicación es impre
 ![28](https://user-images.githubusercontent.com/49009615/99662353-dfbfda80-2a43-11eb-9ede-d19f6fc100ce.png)
 
 # Apoyo en Front-End
-Gracias a la Barra de Navegación de Android, la interfaz del proyecto no precisa de tener un botón para retornar a la pantalla anterior; es decir, la programación debe orientarse a conectar dicha barra con el programa. Asimismo, cabe resaltar que al finalizar muchas acciones tanto en el modo usuario como administrador, se espera que el usuario sea notificado por el proceso y retorne a su respectivo Menú. Sin embargo, es claro que existen otros contextos en los que el actuador será redirigido a la pantalla anterior por el mismo sistema. Dichas aclaraciones toman incapie al probar el flujo de activies en Framer ya que la plataforma de diseño no cuenta con la Navigation Bar.
+Gracias a la Barra de Navegación de Android, la interfaz del proyecto no precisa de tener un botón para retornar a la pantalla anterior; es decir, la programación debe orientarse a conectar dicha barra con el programa. Asimismo, cabe resaltar que al finalizar muchas acciones tanto en el modo usuario como administrador, se espera que el usuario sea notificado por el proceso y retorne a su respectivo Menú. Sin embargo, es claro que existen otros contextos en los que el actuador será redirigido a la pantalla anterior por el mismo sistema. Dichas aclaraciones toman incapie al probar el flujo de activies en Framer ya que la plataforma de diseño que al no contar con la Navigation Bar, retorna a una pantalla que permita seguir experimentando con el flujo.
 
 
 
