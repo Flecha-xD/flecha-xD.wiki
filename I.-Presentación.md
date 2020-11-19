@@ -23,11 +23,13 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤ➣ Adecuaciones <br>
 ➲ Requerimientos Generales <br>
 ➲ Usuarios<br>
-
+ㅤㅤㅤㅤㅤ➣ Administador de Sistemas <br>ㅤㅤ
+ㅤㅤㅤㅤㅤ➣ Atención al Cliente <br>
+ㅤㅤㅤㅤㅤ➣ Consumidor <br>
 ## Casos de Uso
 ➲ Introducción <br>
 ➲ Diagramas <br>
-ㅤㅤㅤㅤㅤ➣ Administradores <br>
+ㅤㅤㅤㅤㅤ➣ Atención Al Cliente<br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ingresar como administrador <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ver, desechar y atender Reclamos <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Ver Historial de Reclamos Atendidos <br>
@@ -42,11 +44,13 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Averiguar sobre el Contacto <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Conocer más sobre la normativa <br>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Cambiar configuraciones y revisar historial de reclamos <br>
+ㅤㅤㅤㅤㅤ➣ Administrador de Sistemas <br>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ➫ Registrar a los usuarios de Atención al Cliente <br>
 ## Mockups
 ➲ Introducción <br>
-➲ Interfaz de Usuario <br>
+➲ Interfaz de Consumidor <br>
 ㅤㅤㅤㅤㅤ➣ Activities <br>
-➲ Interfaz de Administrador <br>
+➲ Interfaz de Atención al Cliente <br>
 ㅤㅤㅤㅤㅤ➣ Activities <br>
 ➲ Apoyo en Front-End <br>
 
