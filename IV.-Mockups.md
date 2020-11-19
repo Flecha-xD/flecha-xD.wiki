@@ -45,14 +45,14 @@ Según es requerido por el cliente, la aplicación ha de encontrarse disponible 
 
 ![110](https://user-images.githubusercontent.com/49009615/99662356-e0587100-2a43-11eb-9e55-64688fdc136b.png)
 
-# Interfaz de Administrador
+# Interfaz de Funcionario de Atención al Cliente
 Tal y como se requiere por el cliente, para el manejo de la aplicación es imprescindible una interfaz gráfica de fácil acceso para los funcionarios del Viceministerio de Defensa de los Derechos del Usuario y Consumidor. 
 ## Activities
-### ➣ Acceder a Cuenta como Administrador
+### ➣ Acceder a Cuenta como Funcionario
 > _SplashScreen -> Menú -> Configuraciones -> Click en Admin_
 
 ![21](https://user-images.githubusercontent.com/49009615/99662339-dd5d8080-2a43-11eb-8d0b-81d5f8135a68.png)
-### ➣ Menú Principal como Administrador
+### ➣ Menú Principal como Funcionario
 > _SplashScreen -> Menú -> Configuraciones -> Registro de Admin -> Click en Acceder_
 
 ![22](https://user-images.githubusercontent.com/49009615/99662341-dd5d8080-2a43-11eb-8d17-f390757d3aac.png)
@@ -82,7 +82,7 @@ Tal y como se requiere por el cliente, para el manejo de la aplicación es impre
 ![28](https://user-images.githubusercontent.com/49009615/99662353-dfbfda80-2a43-11eb-9ede-d19f6fc100ce.png)
 
 # Apoyo en Front-End
-Gracias a la Barra de Navegación de Android, la interfaz del proyecto no precisa de tener un botón para retornar a la pantalla anterior; es decir, la programación debe orientarse a conectar dicha barra con el programa. Asimismo, cabe resaltar que al finalizar muchas acciones tanto en el modo consumidor como administrador, se espera que el usuario sea notificado por el proceso y retorne a su respectivo Menú. Sin embargo, es claro que existen otros contextos en los que el actuador será redirigido a la pantalla anterior por el mismo sistema. Dichas aclaraciones toman incapie al probar el flujo de activies en Framer ya que la plataforma de diseño que al no contar con la Navigation Bar, retorna a una pantalla que permita seguir experimentando con el flujo. Por otra parte, la aplicación cuenta con botones que redirigen la atención fuera de la plataforma; esto se lo puede ver mayormente en las pantallas de contacto que abren interfaces de llamadas, mapas, correos y web independientes al programa, por ello, dentro del flujo presentado por Framer, estas se encuentran limitadas.
+Gracias a la Barra de Navegación de Android, la interfaz del proyecto no precisa de tener un botón para retornar a la pantalla anterior; es decir, la programación debe orientarse a conectar dicha barra con el programa. Asimismo, cabe resaltar que al finalizar muchas acciones tanto en el modo consumidor como funcionario, se espera que el usuario sea notificado por el proceso y retorne a su respectivo Menú. Sin embargo, es claro que existen otros contextos en los que el actuador será redirigido a la pantalla anterior por el mismo sistema. Dichas aclaraciones toman incapie al probar el flujo de activies en Framer ya que la plataforma de diseño que al no contar con la Navigation Bar, retorna a una pantalla que permita seguir experimentando con el flujo. Por otra parte, la aplicación cuenta con botones que redirigen la atención fuera de la plataforma; esto se lo puede ver mayormente en las pantallas de contacto que abren interfaces de llamadas, mapas, correos y web independientes al programa, por ello, dentro del flujo presentado por Framer, estas se encuentran limitadas.
 
 
 
