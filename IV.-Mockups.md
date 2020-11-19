@@ -1,14 +1,14 @@
 # Introducción
 Los mockups son un modelo de la interfaz gráfica que da a conocer el diseño de las pantallas de la aplicación. En estos, se puede mostrar como los usuarios proceden entre pantallas mostrando la respuesta del sistema que se espera programar. Para ello, se empleó la herramienta de Framer X que basa sus diseños en React.js. <br>
 Secuencia de activities: https://rb.gy/dr63od
-# Interfaz de Usuario
+# Interfaz de Consumidor
 Según es requerido por el cliente, la aplicación ha de encontrarse disponible para cualquier boliviano o boliviana que disponga de un dispositivo Android con acceso a internet para descargas desde la PlayStore.
 ## Activities
 ### ➣ Splash Screen
 > _acceso Directo_
 
 ![11](https://user-images.githubusercontent.com/49009615/99662317-d898cc80-2a43-11eb-9b68-cfba269439fc.png)
-### ➣ Menú Principal de Usuario
+### ➣ Menú Principal de Consumidor
 > _SplashScreen -> Menú_
 
 ![12](https://user-images.githubusercontent.com/49009615/99662325-da629000-2a43-11eb-865b-3036e44eb035.png)
@@ -40,7 +40,7 @@ Según es requerido por el cliente, la aplicación ha de encontrarse disponible 
 > _SplashScreen -> Menú -> Click en Tuerca_
 
 ![19](https://user-images.githubusercontent.com/49009615/99662338-dcc4ea00-2a43-11eb-969e-96c4db6705f8.png)
-### ➣ Historial de Reclamos del Usuario
+### ➣ Historial de Reclamos del Consumidor
 > _SplashScreen -> Menú -> Configuraciones -> Click en Historial de Reclamos_
 
 ![110](https://user-images.githubusercontent.com/49009615/99662356-e0587100-2a43-11eb-9e55-64688fdc136b.png)
@@ -82,7 +82,7 @@ Tal y como se requiere por el cliente, para el manejo de la aplicación es impre
 ![28](https://user-images.githubusercontent.com/49009615/99662353-dfbfda80-2a43-11eb-9ede-d19f6fc100ce.png)
 
 # Apoyo en Front-End
-Gracias a la Barra de Navegación de Android, la interfaz del proyecto no precisa de tener un botón para retornar a la pantalla anterior; es decir, la programación debe orientarse a conectar dicha barra con el programa. Asimismo, cabe resaltar que al finalizar muchas acciones tanto en el modo usuario como administrador, se espera que el usuario sea notificado por el proceso y retorne a su respectivo Menú. Sin embargo, es claro que existen otros contextos en los que el actuador será redirigido a la pantalla anterior por el mismo sistema. Dichas aclaraciones toman incapie al probar el flujo de activies en Framer ya que la plataforma de diseño que al no contar con la Navigation Bar, retorna a una pantalla que permita seguir experimentando con el flujo. Por otra parte, la aplicación cuenta con botones que redirigen la atención fuera de la plataforma; esto se lo puede ver mayormente en las pantallas de contacto que abren interfaces de llamadas, mapas, correos y web independientes al programa, por ello, dentro del flujo presentado por Framer, estas se encuentran limitadas.
+Gracias a la Barra de Navegación de Android, la interfaz del proyecto no precisa de tener un botón para retornar a la pantalla anterior; es decir, la programación debe orientarse a conectar dicha barra con el programa. Asimismo, cabe resaltar que al finalizar muchas acciones tanto en el modo consumidor como administrador, se espera que el usuario sea notificado por el proceso y retorne a su respectivo Menú. Sin embargo, es claro que existen otros contextos en los que el actuador será redirigido a la pantalla anterior por el mismo sistema. Dichas aclaraciones toman incapie al probar el flujo de activies en Framer ya que la plataforma de diseño que al no contar con la Navigation Bar, retorna a una pantalla que permita seguir experimentando con el flujo. Por otra parte, la aplicación cuenta con botones que redirigen la atención fuera de la plataforma; esto se lo puede ver mayormente en las pantallas de contacto que abren interfaces de llamadas, mapas, correos y web independientes al programa, por ello, dentro del flujo presentado por Framer, estas se encuentran limitadas.
 
 
 
