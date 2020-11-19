@@ -11,6 +11,9 @@ La arquitectura del FrontEnd que se utiliza es:
 //imagen front
 
 ### Tecnologias
+* HTML 5
+* Android
+* MaterialUI
 ## Arquitectura BackEnd
 La arquitectura del BackEnd del proyecto es:
 ### Diagrama
@@ -18,3 +21,9 @@ La arquitectura del BackEnd del proyecto es:
 //imagen back
 
 ### Tecnologias
+* Java
+* Firebase
+* Javascript
+
+## Base de datos
+* Firebase
