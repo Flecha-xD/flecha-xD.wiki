@@ -29,8 +29,8 @@ El objetivo principal del equipo "-> xD (Flecha-xD)", es producir una aplicació
 * Android
 * MaterialUI
 # Usuarios
-* **Administrador de Sistemas.** Poseen permisos de acceso total a la información en la base de datos de manera manual; son los encargados de registrar a los funcionarios del Viceministerio en la Base de Datos para que estos puedan atender los reclamos de los clientes.
+* **Administrador de Sistemas.** Poseen permisos de acceso total a la información en la base de datos de manera manual; son los encargados de registrar a los funcionarios del Viceministerio en la Base de Datos para que estos puedan atender los reclamos de los clientes. Este papel, se lo conocerá explicitamente como Administrador de Sistemas a lo largo del proyecto, y es la entidad con menos limitaciones de acceso y control dentro del sistema.
 
-* **Atención al Cliente.** Poseen permisos de acceso total a la información en la base de datos, además de la capacidad de añadir, actualizar, eliminar datos. Asimismo, pueden validar reclamos e interactuar con las personas que lo requieran.
+* **Atención al Cliente.** Poseen permisos de acceso total a la información en la base de datos, además de la capacidad de añadir, actualizar, eliminar datos. Asimismo, pueden validar reclamos e interactuar con las personas que lo requieran. Este rol, se lo considerará como el administrador dentro de la aplicación; siendo que es el usuario de la aplicación con mayor permiso y con registro, estando únicamente por debajo del Administrador de Sistemas.
 
 * **Consumidores.** A diferencia de los administradores, sólo pueden acceder a información pública o propia, pero nunca de terceros. Como data propia, manejan su registro de reclamos y los datos solicitados al realizar la denuncia. 
