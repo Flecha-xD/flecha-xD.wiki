@@ -45,9 +45,10 @@ La Paz, 19 de noviembre, 2020
 ## Mockups
 ➲ Introducción <br>
 ➲ Interfaz de Usuario <br>
-ㅤㅤㅤㅤㅤ➣ Diagramas <br>
+ㅤㅤㅤㅤㅤ➣ Activities <br>
 ➲ Interfaz de Administrador <br>
-ㅤㅤㅤㅤㅤ➣ Diagramas <br>
+ㅤㅤㅤㅤㅤ➣ Activities <br>
+➲ Apoyo en Front-End <br>
 
 ## Arquitectura de Software
 ➲ Introducción <br>
