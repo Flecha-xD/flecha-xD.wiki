@@ -5,7 +5,7 @@
 <img src="https://is2-ssl.mzstatic.com/image/thumb/Purple114/v4/34/8d/2d/348d2d1f-0c37-5bed-b78d-81e2d14c7f39/source/512x512bb.jpg?w=100" height="300">
 
 # PROYECTO DE INGENIERÍA DE SOFTWARE
-> Sergio Andrés Laguna Jordan -    <br>
+> Sergio Andrés Laguna Jordan - 46125   <br>
 > Fernanda Lorena Martínez Moreno - 46025
 
 La Paz, 19 de noviembre, 2020
