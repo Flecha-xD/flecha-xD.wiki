@@ -8,8 +8,7 @@ La arquitectura que se usa en el presente proyecto es la siguiente:
 La arquitectura del FrontEnd que se utiliza es:
 ### Diagrama
 
-https://user-images.githubusercontent.com/43455115/99703839-fb3fdb00-2a6d-11eb-8dd1-05117b0f5fbf.jpg
-
+![front](https://user-images.githubusercontent.com/43455115/99703839-fb3fdb00-2a6d-11eb-8dd1-05117b0f5fbf.jpg)
 ### Tecnologias
 * HTML 5
 * Android
