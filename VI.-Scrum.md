@@ -28,3 +28,49 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | ------------- | ------------- | ------------- | 
 | Desarrollo de software en cuanto al diseño | L | Por Hacer
 | Integración funcional de las interfaces | L | Por Hacer
+
+# Sprint 2
+## Tareas Completadas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- |
+| Asignación de Prioridades | XXS | Terminado 
+| Clonar repositorio Git | XS | Terminado
+| Conexión de las Interfaces Gráficas | S | Terminado
+| Desarrollo de RecyclerViews | S | Terminado
+
+## Tareas Arrastradas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- | 
+| Desarrollo de software en cuanto al diseño | L | Haciendo
+| Desarrollo del diagrama de Base de Datos | M | Por Hacer
+| Desarrollo de validaciones con Firebase | M | Por Hacer
+| Implementación de Servicios BackEnd con REST, JSON e intermediarios | L | Por Hacer
+| Integración funcional de las interfaces | L | Haciendo
+| Lograr la conexión con la Base de Datos | L | Por Hacer
+| Programación de front-end con asignación de permisos | M | Haciendo
+| Realizar la Descripción del Proyecto | XS | Por Hacer
+| Realizar diagramas de Secuencia | S | Por Hacer
+| Redacción de la Documentación del Backend | S | Por Hacer
+| Redacción de la Documentación del Frontend | S | Por Hacer
+
+# Sprint 3
+## Tareas Completadas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- |
+| Creación de una página de Login para los Funcionarios | M | Terminado
+| Codeo de datos dentro del Sistema | XS | Terminado
+| Desarrollo de software en cuanto al diseño | L | Terminado
+| Desarrollo de soporte Drawable XML | XS | Terminado
+| Elaboración de la documentación del Sprint | S | Terminado
+| Establecimiento de roles para Usuarios | M | Terminado
+| Implementación del encabezado de la aplicación | S | Terminado
+| Inicializar servicios de Google en el código | L | Terminado
+| Iniciar un proyecto en Firebase | M | Terminado
+| Sincronización de Gradle y versiones de Android | S | Terminado
+| Sincronización de la Base de Datos Firebase con el Proyecto | S | Terminado
+| Unión de carpetas mediante Git | S | Terminado
+
+## Tareas Arrastradas
