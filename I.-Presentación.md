@@ -31,9 +31,9 @@ La Paz, 7 de diciembre, 2020
 ㅤㅤㅤㅤㅤ➣ Diagrama de Base de Datos <br>
 ➲ Diagramas de Secuencia <br>
 ㅤㅤㅤㅤㅤ➣ Introducción <br>
-ㅤㅤㅤㅤㅤ➣ Primera secuencia <br>
-ㅤㅤㅤㅤㅤ➣ Segunda secuencia <br>
-ㅤㅤㅤㅤㅤ➣ Tercera Secuencia <br>
+ㅤㅤㅤㅤㅤ➣ Reclamo de Consumidor <br>
+ㅤㅤㅤㅤㅤ➣ Ingreso como Funcionario <br>
+ㅤㅤㅤㅤㅤ➣ Actualización de Producto del Subsidio## ##  <br>
 ## Casos de Uso
 ➲ Introducción <br>
 ➲ Diagramas <br>
@@ -76,5 +76,11 @@ La Paz, 7 de diciembre, 2020
 ## Scrum
 ➲ Introducción <br>
 ➲ Sprint 1 <br>
+ㅤㅤㅤㅤㅤ➣ Tareas Completadas <br>
+ㅤㅤㅤㅤㅤ➣ Tareas Arrastradas <br>
+➲ Sprint 2 <br>
+ㅤㅤㅤㅤㅤ➣ Tareas Completadas <br>
+ㅤㅤㅤㅤㅤ➣ Tareas Arrastradas <br>
+➲ Sprint 3 <br>
 ㅤㅤㅤㅤㅤ➣ Tareas Completadas <br>
 ㅤㅤㅤㅤㅤ➣ Tareas Arrastradas <br>
