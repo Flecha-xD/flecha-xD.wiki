@@ -27,7 +27,7 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤ➣ Atención al Cliente <br>
 ㅤㅤㅤㅤㅤ➣ Consumidor <br>
 ➲ Base De Datos<br>
-ㅤㅤㅤㅤㅤ➣ Introducción <br>ㅤㅤ
+ㅤㅤㅤㅤㅤ➣ Introducción <br>
 ㅤㅤㅤㅤㅤ➣ Diagrama de Base de Datos <br>
 ➲ Diagramas de Secuencia <br>
 ㅤㅤㅤㅤㅤ➣ Introducción <br>
