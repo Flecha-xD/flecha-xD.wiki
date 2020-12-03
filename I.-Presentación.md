@@ -30,8 +30,8 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤ➣ Introducción <br>ㅤㅤ
 ㅤㅤㅤㅤㅤ➣ Diagrama de Base de Datos <br>
 ➲ Diagramas de Secuencia <br>
-ㅤㅤㅤㅤㅤ➣ Introducción <br>ㅤㅤ
-ㅤㅤㅤㅤㅤ➣ Primera Secuencia <br>
+ㅤㅤㅤㅤㅤ➣ Introducción <br>
+ㅤㅤㅤㅤㅤ➣ Primera secuencia <br>
 ㅤㅤㅤㅤㅤ➣ Segunda secuencia <br>
 ㅤㅤㅤㅤㅤ➣ Tercera Secuencia <br>
 ## Casos de Uso
