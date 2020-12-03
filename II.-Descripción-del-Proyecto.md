@@ -46,16 +46,10 @@ COMPLETAR
 ## Introducción
 Los diagramas de secuencia UML son presentaciones bidimesionales que representan al tiempo en relación con los objetos. El tiempo avanza desde la parte superior del diagrama hacia la inferior, exponiendo una serie de mensajes. Mientras que, los objetos, se muestran en un orden irrelevante. Así, se asocia una línea de vida y focos de control que indiquen el itnervalo de tiempo de existencia de los objetos y los periodos de ejecución de una operación. Dicho de otra forma, se compone de cuatro elementos: Objetos, línea de vida, focos de control y mensajes.
 
-## Primera Secuencia
-
-COMPLETAR
-
-## Segunda Secuencia
-
-COMPLETAR
-
-## Tercera Secuencia
-
-COMPLETAR
-
+## Reclamo de Consumidor
+![sec1](https://user-images.githubusercontent.com/49009615/101069532-e6d50580-3578-11eb-98a2-d6bfe9d119c8.jpg)
+## Ingreso como Funcionario
+![sec2](https://user-images.githubusercontent.com/49009615/101069539-e89ec900-3578-11eb-83f1-2964b756afc0.jpg)
+## Actualización de Producto del Subsidio
+![sec3](https://user-images.githubusercontent.com/49009615/101069550-eb99b980-3578-11eb-8923-12aa0102b552.jpg)
 
