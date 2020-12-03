@@ -39,9 +39,7 @@ El objetivo principal del equipo "-> xD (Flecha-xD)", es producir una aplicació
 ## Introducción
 Las bases de datos NoSQL o No Relacionales, están diseñadas para modelos de datos específicos con esquemas flexibles y son son ampliamente reconocidas porque su fácil desarrollo y capacidad de rendimiento escalable. Este tipo, no necesita normalizar o separar tablas con restricciones de claves primarias y externas como lo hace una base de datos relacional; sino, almacena la información en documentos JSON. Con ello, cada elemento se almacena como un atributo de un archivo optimizado. En cuanto a la data almacenada, puede variar de tipo clave-valor, gráficos, memoria, búsqueda o, JSONs; manera que FireBase RealTime DataBase implementa. EN este contexto, su uso está altamente recomendado para catálogos, perfiles de usuario, sistemas de administración de contenido, etc. Para el proyecto, se empleará este servicio de FireBase para compilar la aplicación con Android SDK y que todos los clientes compartan una instancia a tiempo real en la base de datos.
 ## Diagrama de Base de Datos
-
-COMPLETAR
-
+![dbb](https://user-images.githubusercontent.com/49009615/101075228-7e8a2200-3580-11eb-9719-436dc9a8e647.jpg)
 # Diagramas de Secuencia
 ## Introducción
 Los diagramas de secuencia UML son presentaciones bidimesionales que representan al tiempo en relación con los objetos. El tiempo avanza desde la parte superior del diagrama hacia la inferior, exponiendo una serie de mensajes. Mientras que, los objetos, se muestran en un orden irrelevante. Así, se asocia una línea de vida y focos de control que indiquen el itnervalo de tiempo de existencia de los objetos y los periodos de ejecución de una operación. Dicho de otra forma, se compone de cuatro elementos: Objetos, línea de vida, focos de control y mensajes.
