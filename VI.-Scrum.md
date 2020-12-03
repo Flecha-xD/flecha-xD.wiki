@@ -60,15 +60,20 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 
 | TÍTULO | ESTIMADO | ESTADO |
 | ------------- | ------------- | ------------- |
+| Composición del Manifiesto para que Implemente todas las Pantallas | S | Terminado
 | Creación de una página de Login para los Funcionarios | M | Terminado
 | Codeo de datos dentro del Sistema | XS | Terminado
 | Desarrollo de software en cuanto al diseño | L | Terminado
 | Desarrollo de soporte Drawable XML | XS | Terminado
 | Elaboración de la documentación del Sprint | S | Terminado
 | Establecimiento de roles para Usuarios | M | Terminado
+| Implementación de Funcionalidad de Cámara | M | Terminado
+| Implementación de Funcionalidad de Galería| M | Terminado
 | Implementación del encabezado de la aplicación | S | Terminado
 | Inicializar servicios de Google en el código | L | Terminado
 | Iniciar un proyecto en Firebase | M | Terminado
+| Integración Funcional de las interfaces | L | Terminado
+| Programación de FrontEnd con Asignación de Permisos | M | Terminado
 | Sincronización de Gradle y versiones de Android | S | Terminado
 | Sincronización de la Base de Datos Firebase con el Proyecto | S | Terminado
 | Unión de carpetas mediante Git | S | Terminado
