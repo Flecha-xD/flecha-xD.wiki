@@ -8,7 +8,7 @@
 > Sergio Andrés Laguna Jordan - 46125   <br>
 > Fernanda Lorena Martínez Moreno - 46025
 
-La Paz, 19 de noviembre, 2020
+La Paz, 7 de diciembre, 2020
 </div>
 
 ***
