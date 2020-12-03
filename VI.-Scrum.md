@@ -82,3 +82,13 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Unión de carpetas mediante Git | S | Terminado
 
 ## Tareas Arrastradas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- | 
+| Desarrollo de REST en Swagger | S | Por Hacer
+| Desarrollo de Validaciones con Firebase | S | Por Hacer
+| Implementación de Servicios BackEnd con REST, JSON e intermediarios | L | Haciendo
+| Implementar Servicios de Firebase al Código | XL | Haciendo
+| Lograr la Conexión con la Base de Datos | L | Haciendo
+| Redacción de la Documentación del Backend | S | Por Hacer
+| Redacción de la Documentación del Frontend | S | Por Hacer
