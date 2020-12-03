@@ -26,6 +26,14 @@ La Paz, 19 de noviembre, 2020
 ㅤㅤㅤㅤㅤ➣ Administador de Sistemas <br>ㅤㅤ
 ㅤㅤㅤㅤㅤ➣ Atención al Cliente <br>
 ㅤㅤㅤㅤㅤ➣ Consumidor <br>
+➲ Base De Datos<br>
+ㅤㅤㅤㅤㅤ➣ Introducción <br>ㅤㅤ
+ㅤㅤㅤㅤㅤ➣ Diagrama de Base de Datos <br>
+➲ Diagramas de Secuencia <br>
+ㅤㅤㅤㅤㅤ➣ Introducción <br>ㅤㅤ
+ㅤㅤㅤㅤㅤ➣ Primera Secuencia <br>
+ㅤㅤㅤㅤㅤ➣ Segunda secuencia <br>
+ㅤㅤㅤㅤㅤ➣ Tercera Secuencia <br>
 ## Casos de Uso
 ➲ Introducción <br>
 ➲ Diagramas <br>
