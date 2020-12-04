@@ -77,6 +77,8 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Integración Funcional de las interfaces | L | Terminado
 | Programación de FrontEnd con Asignación de Permisos | M | Terminado
 | Realizar Diagramas de Secuencia | S | Terminado
+| Redacción de la Documentación del Backend | S | Terminado
+| Redacción de la Documentación del Frontend | S | Terminado
 | Sincronización de Gradle y versiones de Android | S | Terminado
 | Sincronización de la Base de Datos Firebase con el Proyecto | S | Terminado
 | Unión de carpetas mediante Git | S | Terminado
@@ -90,5 +92,3 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Implementación de Servicios BackEnd con REST, JSON e intermediarios | L | Haciendo
 | Implementar Servicios de Firebase al Código | XL | Haciendo
 | Lograr la Conexión con la Base de Datos | L | Haciendo
-| Redacción de la Documentación del Backend | S | Por Hacer
-| Redacción de la Documentación del Frontend | S | Por Hacer
