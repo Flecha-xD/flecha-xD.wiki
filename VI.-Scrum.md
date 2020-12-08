@@ -92,3 +92,28 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Implementación de Servicios BackEnd con REST, JSON e intermediarios | L | Haciendo
 | Implementar Servicios de Firebase al Código | XL | Haciendo
 | Lograr la Conexión con la Base de Datos | L | Haciendo
+
+# Sprint 4
+## Tareas Completadas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- |
+| Correción del RecyclerView con OnClickPress | S | Terminado
+| Corregir el activity de descripción para el envío de fotos por separado | XS | Terminado
+| Imagenes en Firebase | M | Terminado 
+| Lograr la conexión con la Base de Datos | L | Terminado
+
+## Tareas Arrastradas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- | 
+| Actualización de la Documentación: Sprint | XS | Haciendo
+| Crear la interfaz del superAdmin que haga crud de agregar y quitar usuarios | L | Haciendo
+| Desarrollo de validaciones con Firebase | M | Por Hacer
+| Hacer Diapositivas para Presentar | M | Por Hacer
+| Implementación de Servicios BackEnd con REST, JSON e intermediarios | L | Por Hacer
+| Implementar servicios de firebase al codigo | XL | Haciendo
+| Sincronización de la base de datos con los activities | L | Por Hacer
+| Usar Storage de firebase | L | Haciendo
+
+
