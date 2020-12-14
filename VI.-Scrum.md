@@ -117,3 +117,25 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Sincronización de la base de datos con los activities | L | Por Hacer
 
 
+# Sprint 5
+## Tareas Completadas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- |
+| Implementación de Servicios BackEnd con REST, JSON | L | Terminado
+
+## Tareas Arrastradas
+
+| TÍTULO | ESTIMADO | ESTADO |
+| ------------- | ------------- | ------------- | 
+| Actualización de la Wiki | XS | Haciendo
+| Cargado de data en casillas de inputs | S | Por Hacer 
+| Corrección de la generación del gradle | S | Haciendo
+| Desarrollo de validaciones con Firebase | M | Por Hacer
+| Hacer Diapositivas para Presentar | M | Por Hacer
+| implementación de Rest para los productos del subsidio| M | Haciendo
+| implementación de Rest para los reclamos | L | Haciendo
+| implementación de Rest para los usuarios | M | Haciendo
+| Sincronización de la base de datos con los activities | L | Por Hacer
+
+
