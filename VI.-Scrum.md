@@ -122,6 +122,7 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 
 | TÍTULO | ESTIMADO | ESTADO |
 | ------------- | ------------- | ------------- |
+| Implementación de los releases por yml | S | Terminado
 | Implementación de Servicios BackEnd con REST, JSON | L | Terminado
 
 ## Tareas Arrastradas
