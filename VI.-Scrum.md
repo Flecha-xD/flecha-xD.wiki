@@ -122,6 +122,7 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 
 | TÍTULO | ESTIMADO | ESTADO |
 | ------------- | ------------- | ------------- |
+| Actualización de la Wiki | XS | Terminado
 | Corrección de la generación del gradle | S | Terminado
 | Generación de artefactos con YML | M | Terminado
 | Hacer Diapositivas para Presentar | M | Terminado
@@ -133,7 +134,6 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 
 | TÍTULO | ESTIMADO | ESTADO |
 | ------------- | ------------- | ------------- | 
-| Actualización de la Wiki | XS | Haciendo
 | Cargado de data en casillas de inputs | S | Por Hacer
 | Desarrollo de validaciones con Firebase | M | Por Hacer
 | implementación de Rest para los productos del subsidio| M | Haciendo
