@@ -129,6 +129,7 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Implementación de los releases por yml | S | Terminado
 | Implementación de Servicios BackEnd con REST, JSON | L | Terminado
 | Integración Continua con YML en Actions | XS | Terminado
+| Sincronización de la base de datos con los activities | L | Terminado
 
 ## Tareas Arrastradas
 
@@ -139,6 +140,6 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | implementación de Rest para los productos del subsidio| M | Haciendo
 | implementación de Rest para los reclamos | L | Haciendo
 | implementación de Rest para los usuarios | M | Haciendo
-| Sincronización de la base de datos con los activities | L | Por Hacer
+| Incorporar querys selectivos | M | Por Hacer
 
 
