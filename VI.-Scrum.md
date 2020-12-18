@@ -126,6 +126,7 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Corrección de la generación del gradle | S | Terminado
 | Generación de artefactos con YML | M | Terminado
 | Hacer Diapositivas para Presentar | M | Terminado
+| Desarrollo de validaciones con Firebase | M | Terminado
 | Implementación de los releases por yml | S | Terminado
 | Implementación de Servicios BackEnd con REST, JSON | L | Terminado
 | Integración Continua con YML en Actions | XS | Terminado
@@ -136,7 +137,6 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | TÍTULO | ESTIMADO | ESTADO |
 | ------------- | ------------- | ------------- | 
 | Cargado de data en casillas de inputs | S | Por Hacer
-| Desarrollo de validaciones con Firebase | M | Por Hacer
 | implementación de Rest para los productos del subsidio| M | Haciendo
 | implementación de Rest para los reclamos | L | Haciendo
 | implementación de Rest para los usuarios | M | Haciendo
