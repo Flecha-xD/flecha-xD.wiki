@@ -123,6 +123,8 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | TÍTULO | ESTIMADO | ESTADO |
 | ------------- | ------------- | ------------- |
 | Actualización de la Wiki | XS | Terminado
+| Adaptaciones finales XML | S | Terminado
+| Cargado de data en casillas de inputs | S | Terminado
 | Corrección de la generación del gradle | S | Terminado
 | Generación de artefactos con YML | M | Terminado
 | Hacer Diapositivas para Presentar | M | Terminado
@@ -132,14 +134,15 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | implementación de Rest para los reclamos | L | Terminado
 | implementación de Rest para los usuarios | M | Terminado
 | Implementación de Servicios BackEnd con REST, JSON | L | Terminado
+| Incorporar querys selectivos | M | Terminado
 | Integración Continua con YML en Actions | XS | Terminado
+| Limpieza del codigo | S | Terminado
+| Revisión general de funcionamiento | S | Terminado
+| Sincronización de imagenes con la base de datos | M | Terminado
 | Sincronización de la base de datos con los activities | L | Terminado
 
 ## Tareas Arrastradas
 
-| TÍTULO | ESTIMADO | ESTADO |
-| ------------- | ------------- | ------------- | 
-| Cargado de data en casillas de inputs | S | Haciendo
-| Incorporar querys selectivos | M | Haciendo
+El último Sprint no cuenta con tareas arrastradas.
 
 
