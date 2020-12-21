@@ -140,6 +140,7 @@ Bajo la metodología de SCRUM, se acatan los periodos de tiempo de trabajo o Spr
 | Revisión general de funcionamiento | S | Terminado
 | Sincronización de imagenes con la base de datos | M | Terminado
 | Sincronización de la base de datos con los activities | L | Terminado
+| ultimas correciones | S | Terminado
 
 ## Tareas Arrastradas
 
